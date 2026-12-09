@@ -7,6 +7,11 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+model flags {
+  flag        Int    @id @default(autoincrement())
+  flagtype String @db.VarChar(20)
+}
+
 model installers {
   id        Int    @id @default(autoincrement())
   installer String @db.VarChar(20)

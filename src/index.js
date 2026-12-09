@@ -68,7 +68,7 @@ buttonCreate.addEventListener('clicked', async () => {
 
   const labelDate = new QLabel();
   labelDate.setObjectName("label");
-  labelDate.setText("Date: ");
+  labelDate.setText("Date job was completed: ");
 
   const calendarWidgetCreate = new QCalendarWidget();
   const dateSelector = new QDateEdit();
@@ -78,13 +78,13 @@ buttonCreate.addEventListener('clicked', async () => {
 
   const labelBilled = new QLabel();
   labelBilled.setObjectName("label");
-  labelBilled.setText("Amount Billed: ");
+  labelBilled.setText("Amount Installer Billed: ");
 
   const textBoxBilled = new QLineEdit();
 
   const labelPaid = new QLabel();
   labelPaid.setObjectName("label");
-  labelPaid.setText("Amount Paid: ");
+  labelPaid.setText("Amount Store Paid: ");
 
   const textBoxPaid = new QLineEdit();
 
@@ -637,13 +637,13 @@ buttonEdit.addEventListener('clicked', async () => {
 
   const labelBilled = new QLabel();
   labelBilled.setObjectName("label");
-  labelBilled.setText("Amount Billed: ");
+  labelBilled.setText("Amount Installer Billed: ");
 
   const textBoxBilled = new QLineEdit();
 
   const labelPaid = new QLabel();
   labelPaid.setObjectName("label");
-  labelPaid.setText("Amount Paid: ");
+  labelPaid.setText("Amount Store Paid: ");
 
   const textBoxPaid = new QLineEdit();
 
