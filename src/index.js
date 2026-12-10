@@ -967,8 +967,8 @@ buttonView.addEventListener('clicked', async () => {
         continue;
       }
 
-      //Check if the job's pay and bill differ by $10 or more.
-      if( Math.abs(mismatchedJobs[x].amountBilled - mismatchedJobs[x].amountPaid) >= 1000 )
+      //Check if the job's billing and payment differ by 5%
+      if ( Math.abs(mismatchedJobs[x].amountBilled - mismatchedJobs[x].amountPaid) / ((mismatchedJobs[x].amountBilled + mismatchedJobs[x].amountPaid)/2) >= 0.05 )
       {
         let tempBilled = (mismatchedJobs[x].amountBilled).toString();
         let billedString = tempBilled.slice(0, tempBilled.length-2) + "." + tempBilled.slice(tempBilled.length-2)
