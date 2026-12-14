@@ -842,7 +842,7 @@ buttonView.addEventListener('clicked', async () => {
   {
     comboboxInstaller3.addItem(undefined, installers[x].installer);
   }
-  comboboxInstaller3.addItem(undefined, "N/A")
+  comboboxInstaller3.addItem(undefined, "Any Installer")
   comboboxInstaller3.setCurrentIndex(installers.length);
 
   const comboboxStore3 = new QComboBox();
@@ -850,7 +850,7 @@ buttonView.addEventListener('clicked', async () => {
   {
     comboboxStore3.addItem(undefined, stores[x].store);
   }
-  comboboxStore3.addItem(undefined, "No Store selected")
+  comboboxStore3.addItem(undefined, "Any Store")
   comboboxStore3.setCurrentIndex(stores.length);
 
   const noPayButton = new QPushButton();
@@ -1001,8 +1001,8 @@ buttonView.addEventListener('clicked', async () => {
           + "\nStore: " + stores[mismatchedJobs[x].storeId-1].store
           + "\nInstaller: " + installers[mismatchedJobs[x].installerId - 1].installer
           + "\nAmount Billed: " + billedString + "\nAmount Paid: " + paidString
-          + "\nDate: " + dateString 
-          + "\nJob Created: " + creationDate + "\nJob edited: " + editDate
+          + "\nBill Date: " + dateString 
+          + "\nJob Entered: " + creationDate + "\nJob Edited: " + editDate
           + "\n\n"
       }
     }
