@@ -20,11 +20,11 @@ model installers {
 model job {
   storeId      Int
   PO           String    @db.VarChar(10)
-  billDate     DateTime  @db.Date
+  billDate     DateTime?  @db.Date
   amountBilled Int?
   amountPaid   Int?
   installerId  Int?
-  creationDate DateTime? @db.Date
+  creationDate DateTime @db.Date
   editDate     DateTime? @db.Date
 
   @@id([storeId, PO])
