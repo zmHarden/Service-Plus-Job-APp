@@ -8,7 +8,7 @@ datasource db {
 }
 
 model flags {
-  flag        Int    @id @default(autoincrement())
+  flag     Int    @id @default(autoincrement())
   flagtype String @db.VarChar(20)
 }
 
@@ -20,12 +20,13 @@ model installers {
 model job {
   storeId      Int
   PO           String    @db.VarChar(10)
-  billDate     DateTime?  @db.Date
+  billDate     DateTime? @db.Date
   amountBilled Int?
   amountPaid   Int?
   installerId  Int?
-  creationDate DateTime @db.Date
+  creationDate DateTime  @db.Date
   editDate     DateTime? @db.Date
+  jobComplete  Int?      @default(0) @db.TinyInt
 
   @@id([storeId, PO])
   @@index([installerId], map: "Job_installerId_fkey")
